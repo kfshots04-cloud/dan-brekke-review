@@ -1,0 +1,35 @@
+2:"$Sreact.fragment"
+3:"/dan-brekke-review/_next/static/chunks/2udve9c261ag4.js"
+4:"/dan-brekke-review/_next/static/chunks/27u8uzlot1g7t.js"
+5:"/dan-brekke-review/_next/static/chunks/0bd0g9mtrpf75.js"
+6:"/dan-brekke-review/_next/static/chunks/3r91v42lbgk00.js"
+7:"/dan-brekke-review/_next/static/chunks/3xwuw41q1htvc.js"
+8:I[39756,["$3","$4","$5","$6","$7"],"default"]
+9:I[37457,["$3","$4","$5","$6","$7"],"default"]
+e:"/dan-brekke-review/_next/static/chunks/0chlv5sq89j_l.js"
+f:I[30207,["$3","$4","$5","$6","$7","$e"],"Pic"]
+10:I[90689,["$3","$4","$5","$6","$7","$e"],"T"]
+11:I[8620,["$3","$4","$5","$6","$7","$e"],"MailButton"]
+12:I[30207,["$3","$4","$5","$6","$7","$e"],"Email"]
+13:I[22016,["$3","$4","$5","$6","$7","$e"],""]
+14:I[44603,["$3","$4","$5","$6","$7","$e"],"BookingForm"]
+15:I[97367,["$3","$4","$5","$6","$7"],"OutletBoundary"]
+16:"$Sreact.suspense"
+19:"ViewportBoundary"
+1a:I[97367,["$3","$4","$5","$6","$7"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$3","$4","$5","$6","$7"],"$1b"]
+1d:I[27201,["$3","$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"bkg","children":[["$","header",null,{"children":[["$","div",null,{"className":"bkg-p","children":["$","$Lf",null,{"k":"booking.photo","src":"holmes-band","alt":"The Dan Brekke Band, from left: Al Berg, Travis Atwood, Dan Brekke and Matthew Tinjum, backstage at the Holmes Theatre","pos":"50% 22%","priority":true}]}],["$","h1",null,{"children":["$","$L10",null,{"k":"booking.h","children":"Tell us about your night."}]}]]}],["$","div",null,{"className":"bkg-b","children":[["$","aside",null,{"children":[["$","h2",null,{"children":["$","$L10",null,{"k":"booking.get","children":"What you get"}]}],["$","p",null,{"children":["$","$L10",null,{"k":"booking.get.p","children":"Four players: vocals, guitar, fiddle, bass, drums, keys and organ. Original songs plus a deep book of country and southern rock."}]}],["$","h2",null,{"children":["$","$L10",null,{"k":"booking.rooms","children":"Rooms they’ve played lately"}]}],["$","p",null,{"children":["$","$L10",null,{"k":"booking.rooms.p","children":"WE Fest, the Holmes Theatre, 4 Bears Casino, the Diamond Lounge, Arthur’s Barn, and an outdoor bill with Chase Rice in Fargo."}]}],["$","h2",null,{"children":["$","$L10",null,{"k":"booking.email","children":"Rather just email?"}]}],["$","p",null,{"children":[["$","$L10",null,{"k":"booking.name","children":"Dan Brekke Band Booking"}],["$","br",null,{}],["$","$L11",null,{"className":"mail-a","children":["$","$L12",null,{}]}]]}],["$","p",null,{"children":["$","$L13",null,{"href":"/epk","className":"lnk","children":["$","$L10",null,{"k":"booking.epk","children":"Open the press kit"}]}]}]]}],["$","$L14",null,{}]]}]]}],[["$","script","script-0",{"src":"/dan-brekke-review/_next/static/chunks/0chlv5sq89j_l.js","async":true}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$c"}}]]
+1:[["children",{"s":"booking","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#C93E27"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Book a live country band | Dan Brekke Band"}],["$","meta","1",{"name":"description","content":"Book the Dan Brekke Band, a four-piece country band from Fargo-Moorhead, for your bar, fair, festival, theatre or private event."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://kfshots04-cloud.github.io/dan-brekke-review/booking"}],["$","meta","4",{"property":"og:title","content":"Book a live country band | Dan Brekke Band"}],["$","meta","5",{"property":"og:description","content":"Book the Dan Brekke Band, a four-piece country band from Fargo-Moorhead, for your bar, fair, festival, theatre or private event."}],["$","meta","6",{"property":"og:url","content":"https://kfshots04-cloud.github.io/dan-brekke-review/booking"}],["$","meta","7",{"property":"og:site_name","content":"Dan Brekke Band"}],["$","meta","8",{"property":"og:locale","content":"en_US"}],["$","meta","9",{"property":"og:image","content":"https://kfshots04-cloud.github.io/dan-brekke-review/media/brand/share.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"The Dan Brekke Band with their guitars, in front of their logo"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Book a live country band | Dan Brekke Band"}],["$","meta","16",{"name":"twitter:description","content":"Book the Dan Brekke Band, a four-piece country band from Fargo-Moorhead, for your bar, fair, festival, theatre or private event."}],["$","meta","17",{"name":"twitter:image","content":"https://kfshots04-cloud.github.io/dan-brekke-review/media/brand/share.jpg"}],["$","meta","18",{"name":"twitter:image:alt","content":"The Dan Brekke Band with their guitars, in front of their logo"}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/dan-brekke-review/icon.png?icon.0te01ltdibkq5.png","sizes":"192x192","type":"image/png"}],["$","link","22",{"rel":"apple-touch-icon","href":"/dan-brekke-review/apple-icon.png?apple-icon.21hdyn7vfkhbb.png","sizes":"180x180","type":"image/png"}],["$","$L1d","23",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$c"}},"u":"$@1f","b":"AKYu3lykNYVWZi14vZ92c"}
+17:null
+1f:true
+c:300
+c:C
+a:"$undefined"
+1e:"$undefined"
+18:"$undefined"

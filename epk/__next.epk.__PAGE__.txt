@@ -1,0 +1,32 @@
+2:"$Sreact.fragment"
+3:"/dan-brekke-review/_next/static/chunks/2udve9c261ag4.js"
+4:"/dan-brekke-review/_next/static/chunks/27u8uzlot1g7t.js"
+5:"/dan-brekke-review/_next/static/chunks/0bd0g9mtrpf75.js"
+6:"/dan-brekke-review/_next/static/chunks/3r91v42lbgk00.js"
+7:"/dan-brekke-review/_next/static/chunks/3xwuw41q1htvc.js"
+8:I[39756,["$3","$4","$5","$6","$7"],"default"]
+9:I[37457,["$3","$4","$5","$6","$7"],"default"]
+e:I[90689,["$3","$4","$5","$6","$7"],"T"]
+f:I[8620,["$3","$4","$5","$6","$7"],"MailButton"]
+10:I[30207,["$3","$4","$5","$6","$7"],"EpkLink"]
+11:I[30207,["$3","$4","$5","$6","$7"],"Lineup"]
+12:I[97367,["$3","$4","$5","$6","$7"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$3","$4","$5","$6","$7"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$3","$4","$5","$6","$7"],"$18"]
+1a:I[27201,["$3","$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"epk","children":[["$","header",null,{"children":[["$","h1",null,{"children":["$","$Le",null,{"k":"epk.h","children":"Press kit"}]}],["$","p",null,{"children":["$","$Le",null,{"k":"epk.p","children":"The short version. Photos, music and riders are in the full EPK."}]}],["$","p",null,{"className":"epk-a","children":[["$","$Lf",null,{"className":"btn btn-brick","children":["$","$Le",null,{"k":"epk.ask","children":"Ask about a date"}]}],["$","$L10",null,{}]]}]]}],["$","section",null,{"className":"epk-bio","children":[["$","div",null,{"children":[["$","h2",null,{"children":["$","$Le",null,{"k":"epk.bio","children":"Short bio"}]}],["$","p",null,{"children":["$","$Le",null,{"k":"epk.bio.p","children":"The Dan Brekke Band is a four-piece country jam band from the Fargo-Moorhead area. Formed in 2022, it pairs outlaw country songwriting with southern rock and long, improvised live sets built on guitar, fiddle, organ and three-part vocals."}]}]]}],["$","div",null,{"children":[["$","h2",null,{"children":["$","$Le",null,{"k":"epk.line","children":"Line-up"}]}],["$","$L11",null,{}]]}],["$","div",null,{"children":[["$","h2",null,{"children":["$","$Le",null,{"k":"epk.fans","children":"For fans of"}]}],["$","p",null,{"children":["$","$Le",null,{"k":"epk.fans.p","children":"Waylon Jennings, Willie Nelson, Jamey Johnson, the Allman Brothers Band, The Band, Sturgill Simpson"}]}]]}],["$","div",null,{"children":[["$","h2",null,{"children":["$","$Le",null,{"k":"epk.seen","children":"Seen on"}]}],["$","p",null,{"children":["$","$Le",null,{"k":"epk.seen.p","children":"[Prairie Musicians](https://www.pbs.org/video/prairie-musicians-the-dan-brekke-band-9topli/) and [Prairie Pulse](https://www.pbs.org/video/dr-elizabeth-bjerke-and-the-dan-brekke-band-v7hwrw/), Prairie Public. [This Side of Country](https://www.buzzsprout.com/785306/episodes/17838424-dan-brekke-interview), 95.9 KRFF."}]}]]}]]}]]}],null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$c"}}]]
+1:[["children",{"s":"epk","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#C93E27"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Press kit, bio and line-up | Dan Brekke Band"}],["$","meta","1",{"name":"description","content":"Press kit for the Dan Brekke Band: short bio, line-up, influences, press and booking contact."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://kfshots04-cloud.github.io/dan-brekke-review/epk"}],["$","meta","4",{"property":"og:title","content":"Press kit, bio and line-up | Dan Brekke Band"}],["$","meta","5",{"property":"og:description","content":"Press kit for the Dan Brekke Band: short bio, line-up, influences, press and booking contact."}],["$","meta","6",{"property":"og:url","content":"https://kfshots04-cloud.github.io/dan-brekke-review/epk"}],["$","meta","7",{"property":"og:site_name","content":"Dan Brekke Band"}],["$","meta","8",{"property":"og:locale","content":"en_US"}],["$","meta","9",{"property":"og:image","content":"https://kfshots04-cloud.github.io/dan-brekke-review/media/brand/share.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"The Dan Brekke Band with their guitars, in front of their logo"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Press kit, bio and line-up | Dan Brekke Band"}],["$","meta","16",{"name":"twitter:description","content":"Press kit for the Dan Brekke Band: short bio, line-up, influences, press and booking contact."}],["$","meta","17",{"name":"twitter:image","content":"https://kfshots04-cloud.github.io/dan-brekke-review/media/brand/share.jpg"}],["$","meta","18",{"name":"twitter:image:alt","content":"The Dan Brekke Band with their guitars, in front of their logo"}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/dan-brekke-review/icon.png?icon.0te01ltdibkq5.png","sizes":"192x192","type":"image/png"}],["$","link","22",{"rel":"apple-touch-icon","href":"/dan-brekke-review/apple-icon.png?apple-icon.21hdyn7vfkhbb.png","sizes":"180x180","type":"image/png"}],["$","$L1a","23",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$c"}},"u":"$@1c","b":"AKYu3lykNYVWZi14vZ92c"}
+14:null
+1c:true
+c:300
+c:C
+a:"$undefined"
+1b:"$undefined"
+15:"$undefined"

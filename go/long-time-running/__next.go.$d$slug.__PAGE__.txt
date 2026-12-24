@@ -1,0 +1,35 @@
+2:"$Sreact.fragment"
+3:"/dan-brekke-review/_next/static/chunks/2udve9c261ag4.js"
+4:"/dan-brekke-review/_next/static/chunks/27u8uzlot1g7t.js"
+5:"/dan-brekke-review/_next/static/chunks/0bd0g9mtrpf75.js"
+6:"/dan-brekke-review/_next/static/chunks/3r91v42lbgk00.js"
+7:"/dan-brekke-review/_next/static/chunks/3xwuw41q1htvc.js"
+8:I[39756,["$3","$4","$5","$6","$7"],"default"]
+9:I[37457,["$3","$4","$5","$6","$7"],"default"]
+10:"/dan-brekke-review/_next/static/chunks/0chlv5sq89j_l.js"
+11:I[30207,["$3","$4","$5","$6","$7","$10"],"Art"]
+12:I[90689,["$3","$4","$5","$6","$7","$10"],"T"]
+13:I[67766,["$3","$4","$5","$6","$7","$10"],"Out"]
+14:I[44603,["$3","$4","$5","$6","$7","$10"],"SignupSheet"]
+15:I[97367,["$3","$4","$5","$6","$7"],"OutletBoundary"]
+16:"$Sreact.suspense"
+19:"ViewportBoundary"
+1a:I[97367,["$3","$4","$5","$6","$7"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$3","$4","$5","$6","$7"],"$1b"]
+1d:I[27201,["$3","$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"go go-ink","children":[["$","div",null,{"className":"go-top","children":[["$","div",null,{"className":"go-i go-cover","children":["$","$L11",null,{"k":"go.long-time-running.image","src":"/dan-brekke-review/media/covers/long-time-running-spotify.jpg","alt":"Cover of Long Time Running by Dan Brekke, an island of pines mirrored in still water","width":1040,"height":1300,"sizes":"(max-width: 900px) 80vw, 40vw","preload":true}]}],["$","div",null,{"className":"go-c","children":[["$","p",null,{"className":"go-k","children":["$","$L12",null,{"k":"go.long-time-running.kicker","children":"Out now"}]}],["$","h1",null,{"children":["$","$L12",null,{"k":"go.long-time-running.title","children":"Long Time Running"}]}],["$","p",null,{"children":["$","$L12",null,{"k":"go.long-time-running.body","children":"Four minutes and two seconds. Pick your player and turn it up."}]}],"$undefined",["$","p",null,{"className":"go-a","children":[["$","$L13",null,{"event":"stream_click","props":{"campaign":"ltr-single"},"href":"https://open.spotify.com/album/7c4KhCxkytCltkO5hy4S3g","target":"_blank","className":"btn btn-must","children":["$","$L12",null,{"k":"go.long-time-running.cta","children":"Listen on Spotify"}]}],["$","$L13",null,{"event":"stream_click","props":{"campaign":"ltr-single"},"href":"https://music.apple.com/us/album/long-time-running/1662373589","className":"btn btn-line","children":["$","$L12",null,{"k":"go.long-time-running.second","children":"Listen on Apple Music"}]}]]}]]}]]}],["$","div",null,{"className":"join join-in","children":["$","$L14",null,{"source":"ltr-single","k":"go.join","title":"Hear about the next one"}]}]]}],[["$","script","script-0",{"src":"/dan-brekke-review/_next/static/chunks/0chlv5sq89j_l.js","async":true}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$c"}}]]
+d:[["children",{"s":{"n":"slug","t":"d","k":"long-time-running","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@e","v":"$b","s":"$c"},"c":"$Qf"}]]
+1:[["children",{"s":"go","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#C93E27"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Long Time Running | Dan Brekke Band"}],["$","meta","1",{"name":"description","content":"Out now. Four minutes and two seconds. Pick your player and turn it up."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://kfshots04-cloud.github.io/dan-brekke-review/music/long-time-running"}],["$","meta","4",{"property":"og:title","content":"Long Time Running | Dan Brekke Band"}],["$","meta","5",{"property":"og:description","content":"Out now. Four minutes and two seconds. Pick your player and turn it up."}],["$","meta","6",{"property":"og:url","content":"https://kfshots04-cloud.github.io/dan-brekke-review/music/long-time-running"}],["$","meta","7",{"property":"og:site_name","content":"Dan Brekke Band"}],["$","meta","8",{"property":"og:locale","content":"en_US"}],["$","meta","9",{"property":"og:image","content":"https://kfshots04-cloud.github.io/dan-brekke-review/media/covers/long-time-running-spotify.jpg"}],["$","meta","10",{"property":"og:image:alt","content":"Cover of Long Time Running by Dan Brekke, an island of pines mirrored in still water"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Long Time Running | Dan Brekke Band"}],["$","meta","14",{"name":"twitter:description","content":"Out now. Four minutes and two seconds. Pick your player and turn it up."}],["$","meta","15",{"name":"twitter:image","content":"https://kfshots04-cloud.github.io/dan-brekke-review/media/covers/long-time-running-spotify.jpg"}],["$","meta","16",{"name":"twitter:image:alt","content":"Cover of Long Time Running by Dan Brekke, an island of pines mirrored in still water"}],["$","link","17",{"rel":"icon","href":"/dan-brekke-review/icon.png?icon.0te01ltdibkq5.png","sizes":"192x192","type":"image/png"}],["$","link","18",{"rel":"apple-touch-icon","href":"/dan-brekke-review/apple-icon.png?apple-icon.21hdyn7vfkhbb.png","sizes":"180x180","type":"image/png"}],["$","$L1d","19",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$c"}},"u":"$@1f","b":"AKYu3lykNYVWZi14vZ92c"}
+17:null
+1f:true
+c:300
+c:C
+e:"$undefined"
+a:"$undefined"
+1e:"$undefined"
+18:"$undefined"

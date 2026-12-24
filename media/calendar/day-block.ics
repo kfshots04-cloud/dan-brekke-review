@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dan Brekke//Shows//EN
+BEGIN:VEVENT
+UID:day-block-2027-01-02@danbrekkemusic.com
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=America/Chicago:20270102T190000
+DURATION:PT3H
+SUMMARY:Dan Brekke Band at Day Block Brewing
+LOCATION:Day Block Brewing\, 1105 Washington Ave S\, Minneapolis\, MN
+END:VEVENT
+END:VCALENDAR

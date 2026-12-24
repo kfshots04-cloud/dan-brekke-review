@@ -1,0 +1,32 @@
+2:"$Sreact.fragment"
+3:"/dan-brekke-review/_next/static/chunks/2udve9c261ag4.js"
+4:"/dan-brekke-review/_next/static/chunks/27u8uzlot1g7t.js"
+5:"/dan-brekke-review/_next/static/chunks/0bd0g9mtrpf75.js"
+6:"/dan-brekke-review/_next/static/chunks/3r91v42lbgk00.js"
+7:"/dan-brekke-review/_next/static/chunks/3xwuw41q1htvc.js"
+8:I[39756,["$3","$4","$5","$6","$7"],"default"]
+9:I[37457,["$3","$4","$5","$6","$7"],"default"]
+e:"/dan-brekke-review/_next/static/chunks/0wfytwrq6lxzv.js"
+f:I[30207,["$3","$4","$5","$6","$7","$e"],"Art"]
+10:I[90689,["$3","$4","$5","$6","$7","$e"],"T"]
+11:I[45331,["$3","$4","$5","$6","$7","$e"],"MerchTable"]
+12:I[97367,["$3","$4","$5","$6","$7"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$3","$4","$5","$6","$7"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$3","$4","$5","$6","$7"],"$18"]
+1a:I[27201,["$3","$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"mrc","children":[["$","header",null,{"children":[["$","$Lf",null,{"k":"merch.art","src":"/dan-brekke-review/media/brand/logo-face.png","alt":"Line portrait of Dan Brekke in a knit cap above his striped logo","width":720,"height":720,"sizes":"(max-width: 800px) 70vw, 34vw","preload":true}],["$","div",null,{"children":[["$","h1",null,{"children":["$","$L10",null,{"k":"merch.h","children":"The merch table opens soon."}]}],["$","p",null,{"children":["$","$L10",null,{"k":"merch.p","children":"Nothing’s for sale yet. Pick what you want and we’ll write when it’s printed."}]}]]}]]}],["$","$L11",null,{}],null]}],[["$","script","script-0",{"src":"/dan-brekke-review/_next/static/chunks/0wfytwrq6lxzv.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$c"}}]]
+1:[["children",{"s":"merch","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#C93E27"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Merch: hoodies, tees and hats | Dan Brekke Band"}],["$","meta","1",{"name":"description","content":"Dan Brekke Band hoodies, logo tees and trucker hats. The merch table opens soon. Get on the list for first dibs."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://kfshots04-cloud.github.io/dan-brekke-review/merch"}],["$","meta","4",{"property":"og:title","content":"Merch: hoodies, tees and hats | Dan Brekke Band"}],["$","meta","5",{"property":"og:description","content":"Dan Brekke Band hoodies, logo tees and trucker hats. The merch table opens soon. Get on the list for first dibs."}],["$","meta","6",{"property":"og:url","content":"https://kfshots04-cloud.github.io/dan-brekke-review/merch"}],["$","meta","7",{"property":"og:site_name","content":"Dan Brekke Band"}],["$","meta","8",{"property":"og:locale","content":"en_US"}],["$","meta","9",{"property":"og:image","content":"https://kfshots04-cloud.github.io/dan-brekke-review/media/brand/share.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"The Dan Brekke Band with their guitars, in front of their logo"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Merch: hoodies, tees and hats | Dan Brekke Band"}],["$","meta","16",{"name":"twitter:description","content":"Dan Brekke Band hoodies, logo tees and trucker hats. The merch table opens soon. Get on the list for first dibs."}],["$","meta","17",{"name":"twitter:image","content":"https://kfshots04-cloud.github.io/dan-brekke-review/media/brand/share.jpg"}],["$","meta","18",{"name":"twitter:image:alt","content":"The Dan Brekke Band with their guitars, in front of their logo"}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/dan-brekke-review/icon.png?icon.0te01ltdibkq5.png","sizes":"192x192","type":"image/png"}],["$","link","22",{"rel":"apple-touch-icon","href":"/dan-brekke-review/apple-icon.png?apple-icon.21hdyn7vfkhbb.png","sizes":"180x180","type":"image/png"}],["$","$L1a","23",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$c"}},"u":"$@1c","b":"AKYu3lykNYVWZi14vZ92c"}
+14:null
+1c:true
+c:300
+c:C
+a:"$undefined"
+1b:"$undefined"
+15:"$undefined"
